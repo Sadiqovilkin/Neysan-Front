@@ -1,0 +1,167 @@
+#banner {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin: 0px 0 0;
+    padding-top: 120px;
+    height: 100vh;
+
+    h1{
+        position: relative;
+        z-index: 99;
+        text-align: center;
+        font-size: 75px;
+        color: #9A0000;
+        line-height: 84px;
+        font-weight: 800;
+        max-width: 700px;
+    }
+ 
+    background-image: 
+   url("../../../../assets/image/BannerImage.png"),
+   url("../../../../assets/image/BannerCloud.png");
+   
+   background-repeat: no-repeat;
+   background-position: 
+   top 50vh right 50%,
+   top 110vh left 50%;
+      
+  
+  @media (max-width:768px) {
+    background-image: url("../../../../assets/image/BannerCloud.png");
+     background-repeat: no-repeat;
+     background-position: top 55vh left 50%;
+  }
+  @media (min-width:1400px) {
+    background-position:  
+    top 40vh right 50%,
+    top 78vh left 50%, 
+  }
+  .bannerAnimationBgLeft{
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    animation: moveUpDown 5s infinite;
+    z-index: 10;
+    img{
+        width: 300px;
+        height: 300px;
+    }
+    @media (max-width:768px) {
+        top: 25%;
+        left: -10%;
+       img{
+        width: 150px;
+        height: 150px;
+       }
+    }
+    @media (max-width: 460px) {
+        top: 25%;
+        // left: 0;
+    }
+}
+.bannerAnimationBgRight{
+    position: absolute;
+    bottom:5%;
+    right: 0;
+    animation: moveUpDown 4.5s infinite;
+    z-index: 10;
+    img{
+        width: 200px;
+        height: 200px;
+    }
+    @media (max-width:768px) {
+        // right: -10%;
+       img{
+        width: 150px;
+        height: 150px;
+       }
+    }
+}
+ 
+  .qaragatPattern1{
+    position: absolute;
+    bottom: 15vh;
+    left: 50px;
+    z-index: 2;
+    animation: moveLeftright 4.5s infinite;
+    @media (max-width:768px) {
+        width: 50px;
+        height: 50px;
+        left: 2%;
+    }
+  }
+  .qaragatPattern2{
+    width: 100px ;
+    height: 100px;
+    position: absolute;
+    top: 165px;
+    right: 50px;
+    z-index: 10;
+    animation: moveLeftright 6s infinite;
+    @media (max-width:768px) {
+        width: 50px;
+        height: 50px;
+        right: 2%;
+    }
+  }
+    .banner_text_box {
+        text-align: center;
+        max-width: 700px;
+
+        span {
+            text-align: center;
+            font-size: 15px;
+            line-height: 24px;
+            letter-spacing: 9.5%;
+            color: #FAA432;
+
+        }
+
+        h1 {
+            font-family: "Amatic SC", serif;
+            text-align: center;
+            font-size: 85px;
+            color: #9A0000;
+            line-height: 84px;
+            font-weight: 800;
+            max-width: 700px;
+        }
+    }
+
+}
+
+
+@keyframes moveUpDown {
+    0% {
+        transform: translateY(0);
+     
+    }
+
+    50% {
+        transform: translateY(-50px);
+    
+    }
+
+    100% {
+        transform: translateY(0);
+     
+    }
+}
+
+@keyframes moveLeftright {
+    0% {
+        transform: translateX(0px);
+     
+    }
+
+    50% {
+        transform: translateX(20px);
+     
+    }
+
+    100% {
+        transform: translateX(0px);
+      
+    }
+}
